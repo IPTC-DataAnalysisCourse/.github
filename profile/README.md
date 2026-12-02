@@ -9,7 +9,9 @@ For tutorials on Google Colab, please save a copy of the notebook into your Goog
 
 ### Tuesday
 - **[NMR pre-processing](https://drive.google.com/file/d/1mkDMs7ZkNSW0amzX-xbYFweZ0HaKhdh5/view?usp=sharing)**
-- **[LC-MS pre-processing](https://colab.research.google.com/drive/14hDPLxmJ_NmFzPswxBvwMmtMGlLxy0a3?usp=sharing)**
+- **[LC-MS pre-processing](https://colab.research.google.com/drive/1NjnlB-NG7jlVNNQTb05vNM2ZKx0Rvy2-?usp=sharing)**
+
+- 
 
 ### Wednesday
 - **Data Scaling and Normalisation**: ([LC-MS](https://colab.research.google.com/drive/1gtRuLEo5BxAD9s0t_V8XQUcjcgN_gZA-), [NMR](https://colab.research.google.com/drive/1YcBiYSBhdM6cNlEc59Kjl4weVp4wr6wq#scrollTo=HDMYzoF_PeJG))
