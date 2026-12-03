@@ -8,7 +8,7 @@ While this course does not involve writing any code, the tutorials are set in Py
 For tutorials on Google Colab, please save a copy of the notebook into your Google Drive account so you can edit and save your changes. 
 
 ### Tuesday
-- **[NMR pre-processing](https://drive.google.com/file/d/1mkDMs7ZkNSW0amzX-xbYFweZ0HaKhdh5/view?usp=sharing)**
+- **[NMR pre-processing](https://colab.research.google.com/drive/1NjnlB-NG7jlVNNQTb05vNM2ZKx0Rvy2-?usp=sharing)**
 - **[LC-MS pre-processing](https://colab.research.google.com/drive/1NjnlB-NG7jlVNNQTb05vNM2ZKx0Rvy2-?usp=sharing)**
 
 ### Wednesday
